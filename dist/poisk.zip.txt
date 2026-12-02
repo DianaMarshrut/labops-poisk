@@ -1,0 +1,4 @@
+sha256 59c01d54129453fc79858ba83a200bde448cea9b2f0e1e2a04c14f664644603d
+poisk/SKILL.md
+poisk/references/sources.md
+poisk/templates/poisk.html
