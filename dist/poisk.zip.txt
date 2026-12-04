@@ -1,4 +1,4 @@
-sha256 59c01d54129453fc79858ba83a200bde448cea9b2f0e1e2a04c14f664644603d
+sha256 728b4187c6b54b6b492ac12194a47fef21d0dcf9f3fbc5aed6bd5b556950569b
 poisk/SKILL.md
 poisk/references/sources.md
 poisk/templates/poisk.html
